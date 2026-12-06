@@ -1,42 +1,30 @@
-# iReader frontlight
+# iReader KOReader plugins
 
-This external KOReader plugin supports the iReader Ocean 5 Pro.
-The normal frontlight dialog and gestures control the cold and warm LEDs through
-the iReader service. No root access, ADB connection, or system settings
-permission is needed during use.
+A collection of external KOReader plugins for iReader devices. The plugins are
+kept in separate folders so each one can be installed independently.
 
-## Installation
+## Plugins
 
-Download the plugin ZIP from [Releases](../../releases/latest) and extract it. Copy the included
-`ireaderlight.koplugin` folder directly into `koreader/plugins/` on the device,
-then restart KOReader. The resulting layout should be:
+| Plugin | What it does |
+| --- | --- |
+| [iReader light presets](ireaderlight.koplugin/) | Controls the Ocean 5 Pro cold and warm frontlight and applies the device's saved light presets from KOReader. |
+| [iReader Book screensaver](ireaderbookcover.koplugin/) | Sends the cover of the book open in KOReader to iReader's native **Book** screensaver. |
 
-```text
-koreader/
-└── plugins/
-    └── ireaderlight.koplugin/
-        ├── _meta.lua
-        ├── main.lua
-        └── LICENSE
-```
+## Install
 
-## Presets
+Download a release ZIP from [Releases](../../releases), extract it, and copy the
+plugin folder you want to use into koreader/plugins/ on the device. Restart
+KOReader. Each plugin's folder contains its own README with device-specific
+setup and behavior details.
 
-In **Tools → More tools → iReader light presets**, choose Light off, Daytime,
-Night, Quilt, or Custom. The plugin reads the device's saved preset levels and
-its calibration data, and applies the corresponding light output. Adjust the
-saved Daytime, Night and Custom settings in the iReader controls. The system
-panel's selected preset and sliders are not changed by this plugin; using the
-system controls can override the light output. KOReader rereads the hardware
-when its frontlight dialog opens and on resume.
+You can also copy a plugin folder directly from this repository. Keep the
+folder name ending in .koplugin.
 
-The plugin checks the device model, service transaction names, and readable
-frontlight channels before enabling its hooks. The firmware's internal iReader
-API and calibration data may change after a device update; a changed service
-interface disables the plugin's controller instead of sending unknown commands.
+## Compatibility
 
-The brightness, warmth and presets were tested on an Ocean 5 Pro; behavior
-after a device reboot has not yet been verified.
+The plugins target iReader firmware and use device-specific interfaces. They
+were tested on an iReader Ocean 5 Pro. Firmware updates may change those
+interfaces. See each plugin's README for known limitations.
 
 ## License
 
