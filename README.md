@@ -7,10 +7,18 @@ permission is needed during use.
 
 ## Installation
 
-Download this repository as a ZIP and extract it. Rename the extracted folder
-to `ireaderlight.koplugin`, copy that folder into `koreader/plugins/` on the
-device, and restart KOReader. The folder must directly contain `main.lua` and
-`_meta.lua`.
+Download the plugin ZIP from [Releases](../../releases/latest) and extract it. Copy the included
+`ireaderlight.koplugin` folder directly into `koreader/plugins/` on the device,
+then restart KOReader. The resulting layout should be:
+
+```text
+koreader/
+└── plugins/
+    └── ireaderlight.koplugin/
+        ├── _meta.lua
+        ├── main.lua
+        └── LICENSE
+```
 
 ## Presets
 
