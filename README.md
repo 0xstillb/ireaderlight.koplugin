@@ -12,13 +12,14 @@ kept in separate folders so each one can be installed independently.
 
 ## Install
 
-Download a release ZIP from [Releases](../../releases), extract it, and copy the
-plugin folder you want to use into koreader/plugins/ on the device. Restart
-KOReader. Each plugin's folder contains its own README with device-specific
-setup and behavior details.
+For iReader light presets, download the ZIP from [Releases](../../releases) and
+copy its included plugin folder to koreader/plugins/ on the device. The current
+v1.0.0 release contains the light plugin.
 
-You can also copy a plugin folder directly from this repository. Keep the
-folder name ending in .koplugin.
+The Book screensaver plugin is available in the [main branch source
+archive](../../archive/refs/heads/main.zip). Extract it and copy the
+ireaderbookcover.koplugin folder to koreader/plugins/. Restart KOReader. Each
+plugin folder contains a README with device-specific setup and behavior details.
 
 ## Compatibility
 
