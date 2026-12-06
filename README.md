@@ -1,6 +1,6 @@
 # iReader frontlight
 
-This external KOReader plugin supports the iReader Ocean 5 Pro (SM07A-CKDA).
+This external KOReader plugin supports the iReader Ocean 5 Pro.
 The normal frontlight dialog and gestures control the cold and warm LEDs through
 the iReader service. No root access, ADB connection, or system settings
 permission is needed during use.
